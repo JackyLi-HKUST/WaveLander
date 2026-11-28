@@ -34,7 +34,7 @@
 
 ---
 
-> To the best of our knowledge, <strong>WaveLander</strong> is one of the first learning-based methods for autonomous UAV landing on marine USV under wave disturbances.
+> To the best of our knowledge, <strong>WaveLander</strong> is one of the first learning-based methods for autonomous UAV landing on marine USV platform under wave disturbances.
 > The learned policy uses relative height, relative vertical velocity, deck tilt, and tilt rate to set a vertical velocity reference. A conventional flight controller tracks that reference and handles lateral tracking and attitude stabilization.
 
 ## Status
