@@ -5,9 +5,9 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Paper-Under%20Review-lightgrey.svg" alt="Paper">
-  <img src="https://img.shields.io/badge/ICARCV-2026-blue.svg" alt="ICARCV 2026">
-  <img src="https://img.shields.io/badge/Code-Coming%20Soon-orange.svg" alt="Code Coming Soon">
+  <a href="https://arxiv.org/abs/2607.01281"><img src="https://img.shields.io/badge/arXiv-2607.01281-b31b1b.svg" alt="arXiv:2607.01281"></a>
+  <img src="https://img.shields.io/badge/Journal-Work%20in%20Progress-blue.svg" alt="Journal Work in Progress">
+  <img src="https://img.shields.io/badge/Code-Future%20Release-orange.svg" alt="Code Future Release">
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
 </p>
 
@@ -33,16 +33,14 @@
 
 ---
 
-> <strong>WaveLander</strong> is a reinforcement-learning-based hierarchical control framework for UAV landing on wave-disturbed platforms.
+> To the best of our knowledge, <strong>WaveLander</strong> is one of the first learning-based methods for autonomous UAV landing on unmanned surface vehicles (USVs) under wave disturbances.
 > It decouples high-level vertical landing decision-making from low-level flight stabilization, enabling timing-aware descent, holding, and retreat behaviors under dynamic platform motion.
 
 ## Status
 
-🚧 **Code release coming soon.**
+🚧 **Journal work in progress; code release to follow.**
 
-This paper has been submitted to **ICARCV 2026** and is currently under review.  
-The repository is being prepared for public release.
-
+We are currently preparing an extended journal version of this work. The code will be open-sourced at a later stage as the journal work progresses.
 
 ## Overview
 
@@ -54,8 +52,8 @@ WaveLander is evaluated through randomized MuJoCo simulation, Isaac Sim software
 
 ## Paper
 
-The manuscript is currently under review.  
-Paper link and citation information will be updated after publication.
+The preprint is available on arXiv: **[arXiv:2607.01281](https://arxiv.org/abs/2607.01281)**.  
+An extended journal version is currently in preparation.
 
 ## Video
 
@@ -63,14 +61,17 @@ Supplementary experiment videos will be added soon.
 
 ## Citation
 
-Citation information will be updated after the paper becomes available.
+If you find this work useful, please cite the arXiv preprint:
 
 ```bibtex
 @misc{li2026wavelander,
   title  = {{WaveLander}: A Generalizable Hierarchical Control Framework for {UAV} Landing on Wave-Disturbed Platforms via Reinforcement Learning},
   author = {Li, Chun-Kit and Sit, Iok Long and Siu, Ming Fung and Kui, Ka Yu and Lin, Hin Wang and Wang, Pengyu and Shi, Ling},
   year   = {2026},
-  note   = {Submitted to ICARCV 2026, under review}
+  eprint = {2607.01281},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url    = {https://arxiv.org/abs/2607.01281}
 }
 ```
 
@@ -83,5 +84,4 @@ We thank **Prof. Ling Shi** for his guidance and support throughout this researc
 
 The code will be released under the MIT License upon public release.
 
-```
-```
+
