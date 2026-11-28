@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2607.01281"><img src="https://img.shields.io/badge/arXiv-2607.01281-b31b1b.svg" alt="arXiv:2607.01281"></a>
+  <img src="https://img.shields.io/badge/ICARCV%202026-Oral%20Presentation-blue.svg" alt="ICARCV 2026 Oral Presentation">
   <img src="https://img.shields.io/badge/Journal-Work%20in%20Progress-blue.svg" alt="Journal Work in Progress">
   <img src="https://img.shields.io/badge/Code-Future%20Release-orange.svg" alt="Code Future Release">
   <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT">
@@ -51,6 +52,8 @@ The learned policy takes a compact platform-relative observation, including rela
 WaveLander is evaluated through randomized MuJoCo simulation, Isaac Sim software-in-the-loop transfer, and a representative real-world deployment test. The results show that the learned vertical policy improves touchdown timing compared with fixed-descent behavior and provides a compact interface for deployment-oriented UAV landing on moving marine platforms.
 
 ## Paper
+
+WaveLander was accepted for **oral presentation at ICARCV 2026**.
 
 The preprint is available on arXiv: **[arXiv:2607.01281](https://arxiv.org/abs/2607.01281)**.  
 An extended journal version is currently in preparation.
